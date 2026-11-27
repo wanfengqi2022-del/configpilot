@@ -1,0 +1,30 @@
+{
+  "name": "configpilot",
+  "version": "0.1.0",
+  "description": "",
+  "scripts": {
+    "test": "node --disable-warning=ExperimentalWarning --experimental-strip-types --test --test-isolation=none tests/config.test.ts",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build"
+  },
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": "^22.13.0 || >=24.0.0"
+  },
+  "private": true,
+  "dependencies": {
+    "jsonc-parser": "^3.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "smol-toml": "^1.9.1",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}

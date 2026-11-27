@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+:root { font: 16px/1.45 "Segoe UI", system-ui, sans-serif; color: #162433; background:#eff4f2; }
+body { margin: 0; }
+main { width:min(1220px, 94%); margin:auto; }
+.top, nav, .actionbar, .panel-header, .controls { display:flex; align-items:center; flex-wrap:wrap; gap:.55rem; }
+.top, .panel-header { justify-content:space-between; }
+.top { padding:1.1rem 0; border-bottom:1px solid #b7c9c3; }
+.top strong { font-size:1.15rem; }
+.mark { background:#0b5849; color:#fff; padding:.2rem .48rem; border-radius:.4rem; font:600 1rem Consolas, monospace; }
+.intro { padding:clamp(1rem, 5vw, 3.5rem) 0 1.1rem; }
+h1 { margin:0; font-size:clamp(2rem, 5vw, 4rem); letter-spacing:-.045em; line-height:1.12; }
+h2 { margin:0; font-size:.98rem; }
+p, footer { color:#41576a; }
+nav { margin-bottom:.85rem; }
+button, select { font:inherit; font-size:.87rem; color:#172a38; background:#fff; border:1px solid #b7c9c3; padding:.53rem .75rem; border-radius:.5rem; }
+button:enabled { cursor:pointer; }
+button:disabled { opacity:.6; }
+button[aria-pressed=true] { background:#d2eae1; border-color:#639587; }
+.primary { background:#0b5849; color:#fff; border-color:#0b5849; }
+:focus-visible { outline:2px solid #0b6955; outline-offset:2px; }
+.panes { display:grid; gap:.75rem; grid-template-columns:repeat(2,minmax(0,1fr)); }
+.panel { min-width:0; overflow:hidden; background:#fff; border:1px solid #b7c9c3; border-radius:.75rem; }
+.panel-header { padding:.7rem; }
+textarea { display:block; width:100%; padding:1rem; min-height:275px; resize:vertical; border:0; border-top:1px solid #cddbd6; background:#f9fcfb; color:#162433; font: .875rem/1.65 Consolas, "Liberation Mono", monospace; tab-size:2; }
+textarea:focus-visible { outline-offset:-2px; }
+.output { background:#eaf5ef; }
+.actionbar { margin:.85rem 0; }
+[role=alert] { background:#fff1ee; color:#912e1d; border:1px solid #dfb3aa; padding:.65rem; border-radius:.5rem; }
+footer { margin:1rem 0 1.7rem; font-size:.85rem; }
+@media(max-width:690px) { .panes { grid-template-columns:1fr; } textarea { min-height:185px; } }
