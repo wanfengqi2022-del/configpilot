@@ -1,5 +1,7 @@
 # ConfigPilot
 
+![OSS Club · Winter ’27](./oss-club-light.svg)
+
 [English](README_EN.md)
 
 ConfigPilot 在浏览器内校验、转换和比较 JSON、YAML、TOML 配置。无需账号或 API。配置内容仅在当前页面内存中处理，文件导出由你触发。
